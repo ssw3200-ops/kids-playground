@@ -1,0 +1,75 @@
+{
+ "sources": {
+  "air": {
+   "total": 674,
+   "got": 674,
+   "fields": [
+    "coFlag",
+    "coGrade",
+    "coValue",
+    "dataTime",
+    "khaiGrade",
+    "khaiValue",
+    "mangName",
+    "no2Flag",
+    "no2Grade",
+    "no2Value",
+    "o3Flag",
+    "o3Grade",
+    "o3Value",
+    "pm10Flag",
+    "pm10Grade",
+    "pm10Grade1h",
+    "pm10Value",
+    "pm10Value24",
+    "pm25Flag",
+    "pm25Grade",
+    "pm25Grade1h",
+    "pm25Value",
+    "pm25Value24",
+    "sidoName",
+    "so2Flag",
+    "so2Grade",
+    "so2Value",
+    "stationName"
+   ],
+   "dataTime": "2026-12-19 23:00"
+  },
+  "forecast": {
+   "days": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+   ],
+   "regions": 19
+  },
+  "weather": {
+   "base": "202612192300",
+   "grids": 526,
+   "called": 526,
+   "fails": 55,
+   "have": 471
+  },
+  "uv": {
+   "time": "2026121921",
+   "api": "getUVIdxV5",
+   "regions": 13
+  }
+ },
+ "errors": [
+  "단기예보 (48, 59): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "단기예보 (50, 67): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "단기예보 (51, 110): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "단기예보 (51, 131): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "단기예보 (53, 38): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "자외선 광주 2900000000: resultCode=99 검색결과가 없습니다. [2900000000]",
+  "자외선 충남 4400000000: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "자외선 전남 4600000000: resultCode=99 검색결과가 없습니다. [4600000000]",
+  "자외선 제주 5000000000: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+ ],
+ "reused": [
+  "places"
+ ],
+ "stations_linked": 655,
+ "updated": "2026-12-19 23:22"
+}

@@ -1,0 +1,77 @@
+{
+ "sources": {
+  "air": {
+   "total": 674,
+   "got": 674,
+   "fields": [
+    "coFlag",
+    "coGrade",
+    "coValue",
+    "dataTime",
+    "khaiGrade",
+    "khaiValue",
+    "mangName",
+    "no2Flag",
+    "no2Grade",
+    "no2Value",
+    "o3Flag",
+    "o3Grade",
+    "o3Value",
+    "pm10Flag",
+    "pm10Grade",
+    "pm10Grade1h",
+    "pm10Value",
+    "pm10Value24",
+    "pm25Flag",
+    "pm25Grade",
+    "pm25Grade1h",
+    "pm25Value",
+    "pm25Value24",
+    "sidoName",
+    "so2Flag",
+    "so2Grade",
+    "so2Value",
+    "stationName"
+   ],
+   "dataTime": "2026-12-26 23:00"
+  },
+  "forecast": {
+   "days": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+   ],
+   "regions": 19
+  },
+  "weather": {
+   "base": "202612262300",
+   "grids": 526,
+   "called": 526,
+   "fails": 71,
+   "have": 455
+  },
+  "uv": {
+   "time": "2026122621",
+   "api": "getUVIdxV5",
+   "regions": 13
+  }
+ },
+ "errors": [
+  "단기예보 (46, 119): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "단기예보 (48, 130): HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40)",
+  "단기예보 (49, 37): HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40)",
+  "단기예보 (50, 66): HTTPSConnectionPool(host='apis.data.go.kr', port=443): Read timed out. (read timeout=40)",
+  "단기예보 (50, 67): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "자외선 광주 2900000000: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "자외선 강원 5100000000: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "자외선 강원 4200000000: resultCode=99 검색결과가 없습니다. [4200000000]",
+  "자외선 전북 5200000000: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "자외선 전북 4500000000: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "자외선 전남 4600000000: resultCode=99 검색결과가 없습니다. [4600000000]"
+ ],
+ "reused": [
+  "places"
+ ],
+ "stations_linked": 657,
+ "updated": "2026-12-26 23:59"
+}
